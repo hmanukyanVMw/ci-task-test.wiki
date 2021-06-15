@@ -29,7 +29,7 @@
     </pre></code>
 - For building docker image docker image you should run command like this  
    <pre><code>build -t hmanukyan/logemitter:1.2 . </pre></code>
-    - hmanukyan is docker hub id (should get from [docker-hub account](https://hub.docker.com) account username)  
+    - hmanukyan is docker hub id (should get from [docker-hub](https://hub.docker.com) account username)  
     - logemitter is repo name (could be any name)
     - 1.3 is image name OR tag name (could be any name)
 - In the next step, you mast push docker in your account
