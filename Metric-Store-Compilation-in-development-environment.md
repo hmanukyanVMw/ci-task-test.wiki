@@ -1,6 +1,6 @@
 ### How to compile Metric Store without release in testing in the environment?
 We have 2 types of testing environments.
-1. `smith`
+1. smith
 2. [PCF](https://environments.toolsmiths.cf-app.com/)
 
 For updating binary code we need to ssh VMS in Metric Store and update binary code.
