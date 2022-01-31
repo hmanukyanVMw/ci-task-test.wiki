@@ -1,11 +1,4 @@
-### Metric Store Structure
-Metric Store is composed of 3pice of products
-1. `Nozzle`
-2. `Metric Store`
-3. `CF auth proxy`
-
-
-##### HOW to compile Metric Store without release in testing in the environment?
+##### How to compile Metric Store without release in testing in the environment?
 We have 2 types of testing environments.
 1. `smith`
 2. [PCF](https://environments.toolsmiths.cf-app.com/)
