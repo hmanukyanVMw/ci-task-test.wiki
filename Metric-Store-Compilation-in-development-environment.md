@@ -25,7 +25,7 @@ For updating binary code we need to ssh VMS in Metric Store and update binary co
     ```
   - Copy and Paste in the terminal.
 
-###SSH to Metric Store VM
+### SSH to Metric Store VM
 - Next step is to SSH in one of VM in Metric Store.  
   ```
   bosh deployments
