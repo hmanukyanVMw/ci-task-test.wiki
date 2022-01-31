@@ -1,11 +1,11 @@
-##### How to compile Metric Store without release in testing in the environment?
+### How to compile Metric Store without release in testing in the environment?
 We have 2 types of testing environments.
 1. `smith`
 2. [PCF](https://environments.toolsmiths.cf-app.com/)
 
 For updating binary code we need to ssh VMS in Metric Store and update binary code.
 
-  #####Smith environment.
+  ##### Smith environment.
   - In smith environment for allowing to have an access bosh env we should get the smith env name for example
   by running `smith list` and getting the corresponding name.
   Then set up the config is bosh.
@@ -18,7 +18,7 @@ For updating binary code we need to ssh VMS in Metric Store and update binary co
     ```
   - Copy and Paste in the terminal.
 
-  #####PCF environment.
+  ##### PCF environment.
   - For PCF environment by logging `pcf-target [env-name]` we can get a bosh env configs by this command
     ```
     bosh env 
@@ -41,7 +41,7 @@ This command show only all Metric Store VMS.
   bosh -d [deployment-name] ssh [metric-store-VM-Type]
   ```
 
-###Compiling Metric-Store module and adding in VM
+### Compiling Metric-Store module and adding in VM
 - Our VMs works in Linux platform and for able to correctly run executable we should combine in for the same 
 platform config.
 That's why our compile code looks like
@@ -53,7 +53,7 @@ That's why our compile code looks like
   bosh -d [deployment-name] scp /[metric-store-release-project-path]/metric-store  [metric-store-vm-type]:/tmp/
   ```
   
-###Update metric-store executable file
+### Update metric-store executable file
 - Some operations need to have a sudo permission
   ```
   sudo -i
