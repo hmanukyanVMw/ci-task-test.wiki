@@ -61,7 +61,7 @@ That's why our compile code looks like
 - Metric Store executable file stores in `/var/vcap/packages/metric-store` path with the name of `metric-store`.
 Let's update this file by using our metric-store executable file which we added in tmp folder.
  ```
-  mv /tmp/metric-store /var/vcap/packages/metric-store 
+  mv /tmp/metric-store /var/vcap/packages/metric-store/metric-store 
 ```
 - Then we need to restart Metric Store to have our changes.
   ```
