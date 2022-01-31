@@ -1,4 +1,4 @@
-### How to compile Metric Store without release in testing in the environment?
+### How to compile Metric Store without release in the testing environment?
 We have 2 types of testing environments.
 1. smith
 2. [PCF](https://environments.toolsmiths.cf-app.com/)
