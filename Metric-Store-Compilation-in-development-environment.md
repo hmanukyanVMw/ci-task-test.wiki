@@ -19,7 +19,7 @@ For updating binary code we need to ssh VMS in Metric Store and update binary co
   - Copy and Paste in the terminal.
 
   ##### PCF environment.
-  - For PCF environment by logging `pcf-target [env-name]` we can get a bosh env configs by this command
+  - For the PCF environment by logging `pcf-target [env-name]` we can get a bosh env configs by this command
     ```
     bosh env 
     ```
@@ -31,7 +31,7 @@ For updating binary code we need to ssh VMS in Metric Store and update binary co
   bosh deployments
   ```
 - From this command, we should get the deployment name. e.g. it can looks like `metric-store-2968186e5fc338b2ad08`
-This command show only all Metric Store VMS. 
+This command shows only all Metric Store VMS. 
   ```
   bosh -d [deployment-name] vms
   ```
@@ -63,7 +63,7 @@ Let's update this file by using our metric-store executable file which we added 
  ```
   mv /tmp/metric-store /var/vcap/packages/metric-store/metric-store 
 ```
-- Then we need to restart Metric Store to have our changes.
+- Then we need to restart Metric Store, to have our changes.
   ```
   monit restart metric-store
   ```
